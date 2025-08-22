@@ -1,0 +1,24 @@
+<div class="app-container">
+  <h1>Angular Rspack Asset Extraction Bug Reproduction</h1>
+
+  <div class="test-section">
+    <h2>Test: Background Image from Component Stylesheet</h2>
+    <p>The div below should have a colorful checkered pattern background from <code>./assets/test-pattern.svg</code></p>
+    <div class="pattern-background">
+      <p>This div should have a background image from component stylesheet</p>
+      <p>If you see this text without a colorful checkered background, the bug is present.</p>
+      <p>Check browser dev tools for 404 errors on missing asset files.</p>
+    </div>
+  </div>
+
+  <div class="test-section">
+    <h2>Expected behavior:</h2>
+    <ul>
+      <li>Background image should load successfully</li>
+      <li>No 404 errors in browser console</li>
+      <li>Asset should be copied to dist/static/media/ folder</li>
+    </ul>
+  </div>
+</div>
+
+<router-outlet></router-outlet>

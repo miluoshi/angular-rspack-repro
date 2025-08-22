@@ -1,0 +1,64 @@
+.app-container {
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.test-section {
+  margin: 30px 0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+.pattern-background {
+  /* This URL will demonstrate the bug - the asset should be extracted but isn't */
+  background-image: url('../assets/test-pattern.svg');
+  background-size: 100px 100px;
+  background-repeat: repeat;
+  padding: 40px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background-color: #fff;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.pattern-background p {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 4px;
+  margin: 5px 0;
+}
+
+h1 {
+  color: #333;
+  border-bottom: 2px solid #007acc;
+  padding-bottom: 10px;
+}
+
+h2 {
+  color: #555;
+  margin-top: 0;
+}
+
+code {
+  background: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+}
